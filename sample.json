@@ -1,0 +1,15 @@
+[
+  { "id": 1, "name": "Divya", "age": 20, "city": "Chennai" },
+  { "id": 2, "name": "Amit", "age": 30, "city": "Mumbai" },
+  { "id": 3, "name": "Sneha", "age": 28, "city": "Pune" },
+  { "id": 4, "name": "Raj", "age": 35, "city": "Delhi" },
+  { "id": 5, "name": "Kiran", "age": 22, "city": "Hyderabad" },
+  { "id": 6, "name": "Anjali", "age": 27, "city": "Bangalore" },
+  { "id": 7, "name": "Vikram", "age": 32, "city": "Kolkata" },
+  { "id": 8, "name": "Meena", "age": 24, "city": "Jaipur" },
+  { "id": 9, "name": "Ravi", "age": 29, "city": "Ahmedabad" },
+  { "id": 10, "name": "Priya", "age": 26, "city": "Coimbatore" },
+  { "id": 10, "name": "Priya", "age": 26, "city": "Coimbatore" },
+{ "id": 10, "name": "Priya", "age": 26, "city": "Coimbatore" }
+
+]

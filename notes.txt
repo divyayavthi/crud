@@ -1,0 +1,11 @@
+npm init -y 
+-y --> for skiping info
+
+npm i express cors 
+
+npm i nodemon -D
+
+frontend 
+
+npm create vite@latest client
+npm i axios -- (package)
